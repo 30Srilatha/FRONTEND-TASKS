@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    *{
+            border:0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background-color:  #f4f6fb;
+        }
+        .card{
+            height:420px;
+            width:300px;
+            padding-bottom: 80tpx;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 5px 5px 17px rgb(186, 176, 176);
+            margin-bottom:50px; 
+
+            
+        }
+        #box{
+            display: flex;
+            flex-wrap: wrap;
+            gap:40px;
+            justify-content: center;
+        }
+         img{
+            height:230px;
+            width:100%;
+            object-fit: contain;
+            box-sizing: border-box;
+            padding:15px;
+
+        }
+        #box p{
+            font-weight:600;
+
+        }
+        .button{
+            text-align: center;
+            height:38px;
+            width:200px;
+            background-color: #334160;
+            font-weight:bolder;
+            color:white;
+            font-size: 18px;
+            border:2px solid black;
+            border-radius: 8px;
+
+        }
+        .button:hover{
+            background-color: white;
+            color:#334160;
+            border-radius: 3px solid #334160;
+        }
+
+        .box1{
+            background-color: #31104B;
+            text-align: center;
+            border:1px solid white;
+            margin-bottom: 15px;
+            color: whitesmoke;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .box1 h1{
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        .box1 p{
+            font-size: larger;
+        }
+
+        .box2{
+            background-color: #561e6d;
+            text-align: center;
+            border:1px solid white;
+            padding:10px;
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color:white;
+        }
+
+        .button2{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 60px;
+            border: 1px solid white;
+        }
+        .button2 button{
+            padding: 10px;
+            margin:5px;
+            height:38px;
+            width:300px;
+            font-size: 20px;
+            font-weight: 700;
+            background-color: #e7abf3;
+            border-radius: 5px;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        
+        .button2 button:hover{
+            background-color: #df91ef;
+
+        }
+        
+</style>
+
+<body>
+    <div class="box1">
+    <h1>My Shopping store</h1>
+    <p>Explore our latest products</p>
+    </div>
+
+    <div class="box2">All Products</div>
+    <div class="button2">
+    <button onclick="display()">SHOW PRODUCTS</button>
+    </div>
+    <div id="box">
+
+    </div>
+    
+
+    <script>
+         async function display(){
+        let data=await fetch("https://fakestoreapi.com/products")
+        let res=await data.json()
+        for(let i=0;i<=res.length-1;i++){
+      document.getElementById("box").innerHTML +=`<div class="card">
+            
+            <img src=${res[i].image} alt="">
+            <p>CATEGORY : ${res[i].category}</p>
+            <p>PRICE : ${res[i].price}</p>
+            <p>RATING : ${res[i].rating.rate}</p>
+            <button class="button">ADD TO CART</button>
+        </div>`
+    }
+
+    }
+
+    </script>
+</body>
+</html>
