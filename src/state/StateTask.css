@@ -1,0 +1,112 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+.mainbox{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #EAE2D6;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:450px;
+    width:600px;
+    border:3px solid black;
+    gap:37px;
+    border-radius: 10px;
+    box-shadow: 2px 1px 15px 2px rgb(11, 2, 2);
+    background: linear-gradient(135deg, #7F5D99 0%, #C4A4DA 100%);
+
+}
+
+h2{
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-family: Poor Richard;
+    text-decoration: underline;
+}
+
+.button1{
+    width:100%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+
+button{
+    height:50px;
+    width:200px;
+    font-size: 25px;
+    color:black;
+    border-radius: 10px;
+    padding: 10px;
+   font-weight: bolder;
+   font-family: Segoe Script;
+   box-shadow: 5px 5px 2px black;
+   border: 3px solid black;
+   background-color: #e4c5ed;
+   transition: all;
+}
+
+button:hover{
+    width:215px;
+    transform: translateY(-3px);
+    background-color: #e6adf9;
+}
+
+
+button:active {
+    transform: scale(1.0) translateY(1px);
+    box-shadow: 0px 2px 4px gray;
+}
+
+h1{
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-family: Lucida Calligraphy;
+    color:white;
+    text-shadow: 6px 6px 10px rgb(50, 33, 73);
+
+}
+
+
+.num {
+    display: inline-block;
+    color:#e6d8ea
+}
+
+.box:has(button:active) .num {
+    animation: blink 0.5s ease infinite;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgb(248, 248, 177);
+        color:rgb(10, 5, 42)
+    }
+
+    50% {
+        opacity: 0;
+        text-shadow: 0 0 20px rgb(248, 248, 177);
+        color:rgb(10, 5, 42)
+
+    }
+
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgb(248, 248, 177);
+        color:rgb(10, 5, 42)
+
+    }
+}

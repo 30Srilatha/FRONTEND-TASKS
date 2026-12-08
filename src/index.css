@@ -1,13 +1,84 @@
-body {
+*{
+  padding: 0%;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.mainbox{
+  height: 100vh;
+  width:100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(101, 111, 129);
+ 
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: pink;
+  height:490px;
+  width:500px;
+  border:2px solid black;
+  padding:30px;
+  gap:20px;
+  border-radius: 20px;
+}
+
+.box{
+  width:100%;
+  display: flex;
+  justify-content: space-around;
+}
+.heading{
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.emoji{
+  font-size: 90px;
+}
+
+.msg{
+  font-size: 18px;
+  text-align: center;
+}
+.greet{
+  font-size: 40px;
+  font-family: Poor Richard;
+  letter-spacing: 2px;
+}
+hr{
+  height:1px;
+  width:100%;
+  color:white;
+}
+
+button{
+  height:40px;
+  width:200px;
+  padding:7px;
+  border-radius: 10px;
+  font-weight: bold;
+  background-color: rgb(51, 89, 167);
+  border:2px solid rgb(51, 89, 167);
+
+}
+
+.date , .time{
+  display:flex;
+  flex-direction: column;
+  gap:10px;
+  align-items: center;
+}
+
+.day{
+  width:100vw;
+  padding-left:90px;
+  padding-bottom:15px;
+  font-size: 25px;
+  
 }
